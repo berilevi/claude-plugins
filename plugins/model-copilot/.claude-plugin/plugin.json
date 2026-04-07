@@ -1,0 +1,7 @@
+{
+  "name": "model-copilot",
+  "description": "List and select models from ANTHROPIC_BASE_URL/models, set ANTHROPIC_MODEL.",
+  "author": {
+    "name": "beri"
+  }
+}

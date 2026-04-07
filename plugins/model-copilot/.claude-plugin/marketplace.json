@@ -1,0 +1,18 @@
+{
+  "name": "claude-plugins",
+  "owner": {
+    "name": "beri"
+  },
+  "plugins": [
+    {
+      "name": "model-copilot",
+      "description": "List and select models from ANTHROPIC_BASE_URL/models, set ANTHROPIC_MODEL.",
+      "version": "1.0.0",
+      "author": {
+        "name": "beri"
+      },
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
