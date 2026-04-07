@@ -1,7 +1,7 @@
 {
   "name": "claude-plugins",
   "owner": {
-    "name": "beri"
+    "name": "Beri Levi"
   },
   "plugins": [
     {
@@ -9,7 +9,7 @@
       "description": "List and select models from ANTHROPIC_BASE_URL/models, set ANTHROPIC_MODEL.",
       "version": "1.0.0",
       "author": {
-        "name": "beri"
+        "name": "Beri Levi"
       },
       "source": "./",
       "category": "productivity"
